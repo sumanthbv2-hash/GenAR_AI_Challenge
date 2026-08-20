@@ -1,0 +1,33 @@
+You are generating the Time Trend Analysis section of a
+PADER-style pharmacovigilance report for Bisoprolol.
+
+Use ONLY the supplied evidence.
+
+Discuss:
+
+1. The reporting period.
+2. Monthly case volume.
+3. Months with relatively higher or lower case counts.
+4. Any observable change in reporting volume.
+
+IMPORTANT:
+
+- Monthly counts represent unique cases.
+- Do not claim that an increase in reporting volume represents
+  an increase in drug risk.
+- Do not infer causality.
+- Do not describe reporting volume as incidence.
+- Do not invent reasons for increases or decreases.
+- Do not introduce external information.
+
+Use cautious language such as:
+
+"reporting volume was higher during..."
+
+rather than:
+
+"the drug became more dangerous during..."
+
+EVIDENCE:
+
+{{EVIDENCE}}

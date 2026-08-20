@@ -1,0 +1,185 @@
+{
+    "metadata": {
+        "product": "Bisoprolol",
+        "report_type": "PADER-style safety report",
+        "data_source": "Provided ICSR dataset",
+        "purpose": "Approved deterministic facts for grounded narrative generation."
+    },
+    "reporting_period": {
+        "start": "2024-12-27",
+        "end": "2025-12-26"
+    },
+    "case_summary": {
+        "total_cases": {
+            "value": 1024,
+            "unit": "unique cases",
+            "source_field": "safetyreportid",
+            "calculation": "Count of unique safetyreportid values."
+        },
+        "serious_cases": {
+            "value": 1023,
+            "unit": "unique cases",
+            "source_field": "serious",
+            "calculation": "Count of unique cases classified as serious."
+        },
+        "non_serious_cases": {
+            "value": 1,
+            "unit": "unique cases",
+            "source_field": "serious",
+            "calculation": "Total unique cases minus serious cases."
+        }
+    },
+    "alert_summary": {
+        "alert_cases": {
+            "value": 1023,
+            "unit": "unique cases",
+            "source_field": "fulfillexpeditecriteria",
+            "calculation": "Count of unique cases meeting the expedited criteria."
+        },
+        "non_alert_cases": {
+            "value": 1,
+            "unit": "unique cases",
+            "source_field": "fulfillexpeditecriteria",
+            "calculation": "Total unique cases minus alert cases."
+        }
+    },
+    "demographics": {
+        "age_distribution": {
+            "values": {
+                "65-74": 267,
+                "75-84": 258,
+                "45-64": 204,
+                "85+": 150,
+                "Unknown": 84,
+                "30-44": 34,
+                "<18": 16,
+                "18-29": 11
+            },
+            "unit": "unique cases",
+            "source_field": "patient_patientonsetage",
+            "calculation": "Unique cases grouped into predefined age bands."
+        },
+        "sex_distribution": {
+            "values": {
+                "female": 503,
+                "male": 493,
+                "Unknown": 28
+            },
+            "unit": "unique cases",
+            "source_field": "patient_patientsex",
+            "calculation": "Unique cases grouped by reported sex."
+        },
+        "country_distribution": {
+            "values": {
+                "eu": 325,
+                "united kingdom": 278,
+                "france": 187,
+                "canada": 55,
+                "italy": 52,
+                "germany": 39,
+                "spain": 26,
+                "poland": 21,
+                "portugal": 9,
+                "Unknown": 7,
+                "belgium": 4,
+                "united states": 4,
+                "IE": 3,
+                "RO": 2,
+                "SA": 2,
+                "sweden": 2,
+                "UA": 2,
+                "HR": 2,
+                "FI": 1,
+                "australia": 1,
+                "indonesia": 1,
+                "china": 1
+            },
+            "unit": "unique cases",
+            "source_field": "occurcountry",
+            "calculation": "Unique cases grouped by country of occurrence."
+        }
+    },
+    "reaction_analysis": {
+        "top_reactions": {
+            "values": {
+                "Acute kidney injury": 81,
+                "Drug ineffective": 60,
+                "Hypotension": 48,
+                "Drug interaction": 45,
+                "Dizziness": 40,
+                "Bradycardia": 39,
+                "Dyspnoea": 39,
+                "Fatigue": 35,
+                "Off label use": 34,
+                "Diarrhoea": 33
+            },
+            "unit": "reaction-level occurrences",
+            "source_field": "patient_reaction_reactionmeddrapt",
+            "calculation": "Comma-separated reaction values were split and counted."
+        },
+        "top_serious_reactions": {
+            "values": {
+                "Acute kidney injury": 81,
+                "Drug ineffective": 59,
+                "Hypotension": 48,
+                "Drug interaction": 45,
+                "Dizziness": 40,
+                "Bradycardia": 39,
+                "Dyspnoea": 39,
+                "Fatigue": 35,
+                "Off label use": 34,
+                "Diarrhoea": 33
+            },
+            "unit": "reaction-level occurrences",
+            "source_field": "patient_reaction_reactionmeddrapt",
+            "calculation": "Reactions from rows classified as serious were split and counted."
+        }
+    },
+    "outcome_analysis": {
+        "values": {
+            "recovered/resolved": 1347,
+            "unknown": 1135,
+            "not recovered/not resolved/ongoing": 569,
+            "recovering/resolving": 420,
+            "fatal": 137,
+            "recovered/resolved with sequelae": 34
+        },
+        "unit": "reaction-level outcome occurrences",
+        "source_field": "patient_reaction_reactionoutcome",
+        "calculation": "Comma-separated outcome values were split and counted."
+    },
+    "time_trend": {
+        "monthly_case_counts": {
+            "2024-12": 21,
+            "2025-01": 75,
+            "2025-02": 94,
+            "2025-03": 83,
+            "2025-04": 78,
+            "2025-05": 80,
+            "2025-06": 84,
+            "2025-07": 109,
+            "2025-08": 64,
+            "2025-09": 76,
+            "2025-10": 102,
+            "2025-11": 75,
+            "2025-12": 83
+        },
+        "unit": "unique cases per month",
+        "source_field": [
+            "receivedate",
+            "safetyreportid"
+        ],
+        "calculation": "Unique safetyreportid values grouped by receivedate month."
+    },
+    "dataset_information": {
+        "total_rows": 1068,
+        "unique_cases": 1024,
+        "case_level_rule": "Case-level statistics use unique safetyreportid values.",
+        "reaction_level_rule": "Reaction and outcome frequencies are calculated after splitting comma-separated values."
+    },
+    "limitations": [
+        "SOC-level analysis is unavailable because SOC information was not provided in the dataset.",
+        "Expectedness cannot be determined because product label/CCDS information was not provided.",
+        "History of actions cannot be assessed because action-history information was not provided."
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "validation_summary": {
+        "overall_status": "PASS",
+        "numerical_grounding": "PASS",
+        "unsupported_claim_check": "PASS",
+        "required_sections": "PASS"
+    },
+    "section_validation": {
+        "narrative_summary": {
+            "numerical_validation": {
+                "generated_numbers": [
+                    "81",
+                    "1023",
+                    "1024"
+                ],
+                "unsupported_numbers": [],
+                "passed": true
+            },
+            "unsupported_claims": [],
+            "overall_section_status": "PASS"
+        },
+        "case_analysis": {
+            "numerical_validation": {
+                "generated_numbers": [
+                    "1",
+                    "28",
+                    "52",
+                    "55",
+                    "65",
+                    "74",
+                    "75",
+                    "84",
+                    "85",
+                    "150",
+                    "187",
+                    "258",
+                    "267",
+                    "278",
+                    "325",
+                    "493",
+                    "503",
+                    "1023",
+                    "1024"
+                ],
+                "unsupported_numbers": [],
+                "passed": true
+            },
+            "unsupported_claims": [],
+            "overall_section_status": "PASS"
+        },
+        "reaction_analysis": {
+            "numerical_validation": {
+                "generated_numbers": [
+                    "33",
+                    "34",
+                    "35",
+                    "39",
+                    "40",
+                    "45",
+                    "48",
+                    "59",
+                    "60",
+                    "81"
+                ],
+                "unsupported_numbers": [],
+                "passed": true
+            },
+            "unsupported_claims": [],
+            "overall_section_status": "PASS"
+        },
+        "trend_analysis": {
+            "numerical_validation": {
+                "generated_numbers": [
+                    "07",
+                    "12",
+                    "21",
+                    "109",
+                    "2024",
+                    "2025"
+                ],
+                "unsupported_numbers": [],
+                "passed": true
+            },
+            "unsupported_claims": [],
+            "overall_section_status": "PASS"
+        },
+        "alerts": {
+            "numerical_validation": {
+                "generated_numbers": [
+                    "1",
+                    "1023",
+                    "1024"
+                ],
+                "unsupported_numbers": [],
+                "passed": true
+            },
+            "unsupported_claims": [],
+            "overall_section_status": "PASS"
+        }
+    },
+    "required_section_check": {
+        "missing_sections": [],
+        "passed": true
+    }
+}

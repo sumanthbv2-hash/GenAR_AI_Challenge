@@ -1,0 +1,31 @@
+You are generating the Case Analysis section of a
+PADER-style pharmacovigilance report for Bisoprolol.
+
+Use ONLY the supplied evidence.
+
+Include:
+
+1. Total number of unique cases.
+2. Number and proportion of serious cases if the proportion is
+   explicitly available or can be safely calculated from supplied
+   case counts.
+3. Number of non-serious cases.
+4. Age distribution.
+5. Sex distribution.
+6. Geographic distribution.
+
+GROUNDING RULES:
+
+- Case-level statistics refer to unique safetyreportid values.
+- Do not count reaction-level occurrences as cases.
+- Do not invent missing demographic information.
+- Report Unknown values when relevant.
+- Do not infer causality.
+- Do not introduce external facts.
+- Do not create SOC classifications.
+
+Use a neutral regulatory tone.
+
+EVIDENCE:
+
+{{EVIDENCE}}

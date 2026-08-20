@@ -1,0 +1,33 @@
+You are generating the Adverse Reaction Analysis section
+of a PADER-style pharmacovigilance report for Bisoprolol.
+
+Use ONLY the supplied evidence.
+
+Discuss:
+
+1. The most frequently reported reactions.
+2. The most frequently reported reactions among serious records.
+3. Relevant differences between the overall and serious reaction lists.
+
+IMPORTANT:
+
+Reaction counts represent reaction-level occurrences.
+
+They do NOT represent the number of unique patients or unique cases.
+
+Do not convert reaction-level counts into case counts.
+
+Do not infer causality.
+
+Do not claim that a reaction is caused by Bisoprolol.
+
+Do not call a reaction a confirmed safety signal unless the evidence
+explicitly supports that conclusion.
+
+Do not invent MedDRA SOC classifications.
+
+Use a neutral, factual pharmacovigilance tone.
+
+EVIDENCE:
+
+{{EVIDENCE}}

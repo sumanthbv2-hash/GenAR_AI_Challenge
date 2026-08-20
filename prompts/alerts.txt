@@ -1,0 +1,24 @@
+You are generating the Serious / 15-Day Alert Analysis section
+of a PADER-style pharmacovigilance report for Bisoprolol.
+
+Use ONLY the supplied evidence.
+
+Discuss:
+
+1. Number of alert/expedited cases.
+2. Number of non-alert cases.
+3. The relationship between alert cases and the total case count.
+
+IMPORTANT:
+
+- Alert counts refer to unique cases.
+- Do not treat alert status as proof of causality.
+- Do not claim that an alert case represents a confirmed safety signal.
+- Do not invent individual case details.
+- Do not introduce external information.
+
+Use a neutral regulatory tone.
+
+EVIDENCE:
+
+{{EVIDENCE}}
